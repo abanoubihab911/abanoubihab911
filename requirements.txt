@@ -1,0 +1,9 @@
+google-generativeai
+transformers
+torch
+scikit-learn
+pandas
+numpy
+pillow
+easyocr
+PyMuPDF
